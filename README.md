@@ -1,5 +1,7 @@
 # iPhone SE 2 / iOS 27.2.1：无越狱让灵动岛空闲常驻
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 > 测试日期：2027-01-01  
 > 测试设备：iPhone SE (2nd generation)（`iPhone12,8`，A13，4.7 英寸 LCD）  
 > 系统版本：iOS 27.2.1（`24B156`）  
@@ -272,4 +274,4 @@ com.apple.springboard.plist
 - 本教程与 Apple、华为、Tigisoftware 及各工具作者均无关联，也未获得其背书。Apple、iPhone、iOS、Dynamic Island 是 Apple Inc. 的商标。
 - 本教程仅供个人设备研究与折腾参考。修改系统文件和利用漏洞存在风险；请自行做好备份，并对操作结果负责。
 - 本教程不包含任何 Apple 固件、IPA、签名证书、设备备份或账号信息，也不提供任何绕过 Apple ID 授权的内容。
-- 本文档以 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 许可发布；文中引用的工具各自遵循其原有许可证。
+- 本文档采用 **MIT + NO CLAUDE License（MITNC-1.0，冻结版）**：完整文本见仓库根目录 [`LICENSE`](LICENSE)，原始发布见 [the-shop/mitnc](https://github.com/the-shop/mitnc)（[v1.0 冻结版原文](https://github.com/the-shop/mitnc/blob/main/versions/MITNC-1.0/LICENSE)）。其中 **“NC” 指 No Claude（排除 Anthropic 及其关联方与 Claude 系统），不是“非商业”**；对未被排除的任何人，商业使用、修改与再分发仍然允许。MITNC 不是 OSI 认可的开源许可证，GitHub 可能不会把它识别为标准开源许可证。该许可仅适用于本文档内容；文中引用的工具仍遵循各自许可证（如 GPL-3.0）。
